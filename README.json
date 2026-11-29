@@ -19,7 +19,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 543998,
+            "stars": 544472,
             "topics": [
               "awesome",
               "awesome-list",
@@ -42,8 +42,8 @@
             "id": 80614782,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-23T08:14:50Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-28T16:06:27Z",
+            "open_issues": 3,
             "owner": "run-as-root",
             "repo": "awesome-magento2",
             "stars": 1178,
@@ -112,27 +112,6 @@
         },
         {
           "node_type": "item",
-          "title": "ScandiPWA",
-          "description": "React/Redux PWA theme for Magento 2.3+.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Next-generation front-end for Magento 2",
-            "homepage": "https://scandipwa.com/?utm_source=github&utm_medium=readme&utm_campaign=general",
-            "id": 174561264,
-            "language": "TypeScript",
-            "license": "OSL-3.0",
-            "last_commit": "2026-11-12T17:41:47Z",
-            "open_issues": 536,
-            "owner": "scandipwa",
-            "repo": "scandipwa",
-            "stars": 547,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T05:18:31.202Z"
-        },
-        {
-          "node_type": "item",
           "title": "MageObsidian",
           "description": "🫡 - Open-source Luma replacement using Vite, Vue 3 islands and TailwindCSS 4 on top of native layouts/blocks/templates. Native ESM, HMR, optional Twig engine.",
           "children": [],
@@ -162,6 +141,34 @@
             ]
           },
           "first_seen": "2026-08-28T05:18:31.202Z"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "ScandiPWA",
+              "description": "React/Redux PWA theme for Magento 2.3+.",
+              "children": [],
+              "repo_info": {
+                "archived": true,
+                "description": "Next-generation front-end for Magento 2",
+                "homepage": "https://scandipwa.com/?utm_source=github&utm_medium=readme&utm_campaign=general",
+                "id": 174561264,
+                "language": "TypeScript",
+                "license": "OSL-3.0",
+                "last_commit": "2026-11-12T17:41:47Z",
+                "open_issues": 536,
+                "owner": "scandipwa",
+                "repo": "scandipwa",
+                "stars": 547,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T05:18:31.202Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "🪦 Graveyard — projects no longer recommended"
         }
       ],
       "title": "Front-ends"
@@ -182,7 +189,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-10T17:59:40Z",
-            "open_issues": 73,
+            "open_issues": 74,
             "owner": "nunomaduro",
             "repo": "phpinsights",
             "stars": 5648,
@@ -216,11 +223,11 @@
             "id": 80669528,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T06:22:00Z",
-            "open_issues": 214,
+            "last_commit": "2026-11-28T06:19:15Z",
+            "open_issues": 215,
             "owner": "ddev",
             "repo": "ddev",
-            "stars": 3971,
+            "stars": 3972,
             "topics": [
               "backdrop",
               "craftcms",
@@ -568,7 +575,7 @@
             "id": 606031797,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2025-10-15T09:06:26Z",
+            "last_commit": "2026-11-28T16:06:18Z",
             "open_issues": 0,
             "owner": "run-as-root",
             "repo": "magento2-message-queue-retry",
@@ -583,6 +590,32 @@
             ]
           },
           "first_seen": "2026-08-28T05:18:31.202Z"
+        },
+        {
+          "node_type": "item",
+          "title": "madock",
+          "description": "Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Local development environment based on Docker",
+            "homepage": null,
+            "id": 406900518,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-11-26T10:01:07Z",
+            "open_issues": 1,
+            "owner": "faradey",
+            "repo": "madock",
+            "stars": 42,
+            "topics": [
+              "docker",
+              "local-development",
+              "magento",
+              "magento2"
+            ]
+          },
+          "first_seen": "2026-11-29T01:57:47.055Z"
         },
         {
           "node_type": "item",
@@ -936,7 +969,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-08-20T14:59:35Z",
-                "open_issues": 22,
+                "open_issues": 23,
                 "owner": "ctidigital",
                 "repo": "magento2-configurator",
                 "stars": 174,
@@ -1009,7 +1042,7 @@
             {
               "node_type": "item",
               "title": "Config ImportExport",
-              "description": "🫡 - CLI-based config management.",
+              "description": "CLI-based config management.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1112,7 +1145,7 @@
             {
               "node_type": "item",
               "title": "Magento 2 Prometheus Exporter",
-              "description": "Prometheus Exporter for common Magento data.",
+              "description": "🫡 - Prometheus Exporter for common Magento data.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1153,7 +1186,7 @@
                 "id": 80286161,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-25T15:53:53Z",
+                "last_commit": "2026-11-28T20:56:49Z",
                 "open_issues": 0,
                 "owner": "yireo",
                 "repo": "Yireo_AutoFlushCache",
@@ -1280,7 +1313,7 @@
             {
               "node_type": "item",
               "title": "Deployer Magento2 Recipe",
-              "description": "🫡 - Magento 2 deployment recipe for deployer.",
+              "description": "Magento 2 deployment recipe for deployer.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1328,7 +1361,7 @@
             {
               "node_type": "item",
               "title": "easyaudit-cli",
-              "description": "Static analysis CLI tool for Magento 2 codebases - detects anti-patterns, code quality issues, and architectural problems. SARIF output for CI/CD integration.",
+              "description": "🫡 - Static analysis CLI tool for Magento 2 codebases - detects anti-patterns, code quality issues, and architectural problems. SARIF output for CI/CD integration.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1932,8 +1965,8 @@
                 "id": 1190395089,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-25T18:20:11Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-28T15:35:53Z",
+                "open_issues": 1,
                 "owner": "run-as-root",
                 "repo": "Typesense-Magento-2",
                 "stars": 13,
@@ -1962,7 +1995,7 @@
             {
               "node_type": "item",
               "title": "Magento 2 Blog Extension by Magefan",
-              "description": "🔥 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.",
+              "description": "🔥 🫡 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2092,7 +2125,7 @@
                 "id": 1210378898,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-04-24T08:02:05Z",
+                "last_commit": "2026-11-28T17:01:25Z",
                 "open_issues": 0,
                 "owner": "run-as-root",
                 "repo": "magento-2-seeder",
@@ -2276,8 +2309,8 @@
                 "id": 1116132883,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-17T14:32:39Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-28T12:08:05Z",
+                "open_issues": 6,
                 "owner": "mage-os-lab",
                 "repo": "module-blog",
                 "stars": 26,
@@ -2591,7 +2624,7 @@
             {
               "node_type": "item",
               "title": "Checkout Tester",
-              "description": "Extension to quickly test Checkout changes.",
+              "description": "🫡 - Extension to quickly test Checkout changes.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2600,7 +2633,7 @@
                 "id": 66253147,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-26T19:33:13Z",
+                "last_commit": "2026-11-28T21:37:14Z",
                 "open_issues": 2,
                 "owner": "yireo",
                 "repo": "Yireo_CheckoutTester2",
@@ -2687,7 +2720,7 @@
             {
               "node_type": "item",
               "title": "PageNotFound",
-              "description": "🫡 - Saves upcoming 404s in your database with the possibility to create a redirect.",
+              "description": "Saves upcoming 404s in your database with the possibility to create a redirect.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3178,27 +3211,6 @@
           "children": [
             {
               "node_type": "item",
-              "title": "ScandiPWA Theme",
-              "description": "🔥 - Magento 2.3+ PWA theme based on React and Redux.",
-              "children": [],
-              "repo_info": {
-                "archived": true,
-                "description": "Next-generation front-end for Magento 2",
-                "homepage": "https://scandipwa.com/?utm_source=github&utm_medium=readme&utm_campaign=general",
-                "id": 174561264,
-                "language": "TypeScript",
-                "license": "OSL-3.0",
-                "last_commit": "2026-11-12T17:41:47Z",
-                "open_issues": 536,
-                "owner": "scandipwa",
-                "repo": "scandipwa",
-                "stars": 547,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T05:18:31.202Z"
-            },
-            {
-              "node_type": "item",
               "title": "graphcommerce",
               "description": "🫡 - GraphCommerce® is a headless storefront replacement for Magento 2 (PWA), that delivers a faster, better user experience. Fully customizable (React, Next.js) and open-source.",
               "children": [],
@@ -3288,6 +3300,34 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "ScandiPWA Theme",
+                  "description": "🔥 - Magento 2.3+ PWA theme based on React and Redux.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": true,
+                    "description": "Next-generation front-end for Magento 2",
+                    "homepage": "https://scandipwa.com/?utm_source=github&utm_medium=readme&utm_campaign=general",
+                    "id": 174561264,
+                    "language": "TypeScript",
+                    "license": "OSL-3.0",
+                    "last_commit": "2026-11-12T17:41:47Z",
+                    "open_issues": 536,
+                    "owner": "scandipwa",
+                    "repo": "scandipwa",
+                    "stars": 547,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T05:18:31.202Z"
+                }
+              ],
+              "description": null,
+              "node_type": "group",
+              "title": "🪦 Graveyard — projects no longer recommended"
             }
           ],
           "description": null,
@@ -3431,10 +3471,10 @@
             "language": "PHP",
             "license": "OSL-3.0",
             "last_commit": "2026-11-27T15:18:19Z",
-            "open_issues": 2671,
+            "open_issues": 2672,
             "owner": "magento",
             "repo": "magento2",
-            "stars": 12247,
+            "stars": 12248,
             "topics": [
               "ecommerce",
               "ecommerce-platform",
@@ -3488,7 +3528,7 @@
             "open_issues": 125,
             "owner": "magento",
             "repo": "data-migration-tool",
-            "stars": 340,
+            "stars": 339,
             "topics": []
           },
           "first_seen": "2026-08-28T05:18:31.202Z"
@@ -3536,7 +3576,7 @@
             "open_issues": 93,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32817,
+            "stars": 32816,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -3607,7 +3647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:13:28.232Z",
+    "last_updated": "2026-11-29T01:57:47.055Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Magento 2 Extensions, Resources and other Highlights",
@@ -3615,8 +3655,8 @@
       "id": 80614782,
       "language": "PHP",
       "license": "MIT",
-      "last_commit": "2026-11-23T08:14:50Z",
-      "open_issues": 17,
+      "last_commit": "2026-11-28T16:06:27Z",
+      "open_issues": 3,
       "owner": "run-as-root",
       "repo": "awesome-magento2",
       "stars": 1178,
@@ -3633,7 +3673,7 @@
         "php"
       ]
     },
-    "original_repository_sha": "ad5f8f472683d8aa3a1c47c781ad782447aca44a",
+    "original_repository_sha": "0745dc1f201e59ac1dbefc0a5de7f748d70c8b1b",
     "enhanced_repository": "enhansome/enhansome-magento2",
     "enhanced_repository_description": null,
     "title": "Awesome Magento 2 with stars"
