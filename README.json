@@ -19,7 +19,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544472,
+            "stars": 545011,
             "topics": [
               "awesome",
               "awesome-list",
@@ -42,11 +42,11 @@
             "id": 80614782,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:06:27Z",
+            "last_commit": "2026-11-30T02:06:04Z",
             "open_issues": 3,
             "owner": "run-as-root",
             "repo": "awesome-magento2",
-            "stars": 1178,
+            "stars": 1179,
             "topics": [
               "awesome",
               "awesome-list",
@@ -84,7 +84,7 @@
             "open_issues": 51,
             "owner": "vuestorefront",
             "repo": "vue-storefront",
-            "stars": 10963,
+            "stars": 10962,
             "topics": [
               "commercetools",
               "e-commerce",
@@ -189,7 +189,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-10T17:59:40Z",
-            "open_issues": 74,
+            "open_issues": 73,
             "owner": "nunomaduro",
             "repo": "phpinsights",
             "stars": 5648,
@@ -223,11 +223,11 @@
             "id": 80669528,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:19:15Z",
+            "last_commit": "2026-11-29T06:20:47Z",
             "open_issues": 215,
             "owner": "ddev",
             "repo": "ddev",
-            "stars": 3972,
+            "stars": 3973,
             "topics": [
               "backdrop",
               "craftcms",
@@ -546,7 +546,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-12T12:45:20Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "jellesiderius",
             "repo": "mage-db-sync",
             "stars": 86,
@@ -594,7 +594,7 @@
         {
           "node_type": "item",
           "title": "madock",
-          "description": "Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.",
+          "description": "🫡 - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -603,7 +603,7 @@
             "id": 406900518,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-26T10:01:07Z",
+            "last_commit": "2026-11-29T20:21:54Z",
             "open_issues": 1,
             "owner": "faradey",
             "repo": "madock",
@@ -919,7 +919,7 @@
                 "id": 414967404,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-10-28T19:16:02Z",
+                "last_commit": "2026-11-29T20:30:46Z",
                 "open_issues": 15,
                 "owner": "magewirephp",
                 "repo": "magewire",
@@ -1026,7 +1026,7 @@
                 "open_issues": 19,
                 "owner": "elgentos",
                 "repo": "magento2-cypress-testing-suite",
-                "stars": 172,
+                "stars": 171,
                 "topics": [
                   "cypress",
                   "cypress-io",
@@ -1131,7 +1131,7 @@
                 "id": 65015287,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-26T01:31:58Z",
+                "last_commit": "2026-11-29T19:27:03Z",
                 "open_issues": 3,
                 "owner": "yireo",
                 "repo": "Yireo_Whoops",
@@ -1326,7 +1326,7 @@
                 "open_issues": 27,
                 "owner": "deployphp",
                 "repo": "deployer",
-                "stars": 11126,
+                "stars": 11127,
                 "topics": [
                   "deploy",
                   "deployment",
@@ -2116,7 +2116,7 @@
             {
               "node_type": "item",
               "title": "magento-2-seeder",
-              "description": "Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed.",
+              "description": "🫡 - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2389,7 +2389,7 @@
                 "open_issues": 40,
                 "owner": "SnowdogApps",
                 "repo": "magento2-menu",
-                "stars": 335,
+                "stars": 336,
                 "topics": [
                   "extenstions",
                   "hacktoberfest",
@@ -3471,7 +3471,7 @@
             "language": "PHP",
             "license": "OSL-3.0",
             "last_commit": "2026-11-27T15:18:19Z",
-            "open_issues": 2672,
+            "open_issues": 2675,
             "owner": "magento",
             "repo": "magento2",
             "stars": 12248,
@@ -3573,10 +3573,10 @@
             "language": null,
             "license": "WTFPL",
             "last_commit": "2026-10-30T20:46:41Z",
-            "open_issues": 93,
+            "open_issues": 94,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32816,
+            "stars": 32818,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -3647,7 +3647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:57:47.055Z",
+    "last_updated": "2026-11-30T02:38:16.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Magento 2 Extensions, Resources and other Highlights",
@@ -3655,11 +3655,11 @@
       "id": 80614782,
       "language": "PHP",
       "license": "MIT",
-      "last_commit": "2026-11-28T16:06:27Z",
+      "last_commit": "2026-11-30T02:06:04Z",
       "open_issues": 3,
       "owner": "run-as-root",
       "repo": "awesome-magento2",
-      "stars": 1178,
+      "stars": 1179,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3673,7 +3673,7 @@
         "php"
       ]
     },
-    "original_repository_sha": "0745dc1f201e59ac1dbefc0a5de7f748d70c8b1b",
+    "original_repository_sha": "08ea5913b1abb9bb1256304fd27b0123b9c87f80",
     "enhanced_repository": "enhansome/enhansome-magento2",
     "enhanced_repository_description": null,
     "title": "Awesome Magento 2 with stars"
