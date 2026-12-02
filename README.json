@@ -19,7 +19,7 @@
             "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 545680,
+            "stars": 546424,
             "topics": [
               "awesome",
               "awesome-list",
@@ -42,8 +42,8 @@
             "id": 80614782,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-01T04:08:46Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-01T18:19:35Z",
+            "open_issues": 1,
             "owner": "run-as-root",
             "repo": "awesome-magento2",
             "stars": 1180,
@@ -84,7 +84,7 @@
             "open_issues": 51,
             "owner": "vuestorefront",
             "repo": "vue-storefront",
-            "stars": 10963,
+            "stars": 10961,
             "topics": [
               "commercetools",
               "e-commerce",
@@ -192,7 +192,7 @@
             "open_issues": 74,
             "owner": "nunomaduro",
             "repo": "phpinsights",
-            "stars": 5648,
+            "stars": 5650,
             "topics": [
               "analytics",
               "architecture",
@@ -223,11 +223,11 @@
             "id": 80669528,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T06:31:48Z",
-            "open_issues": 208,
+            "last_commit": "2026-12-02T15:48:23Z",
+            "open_issues": 207,
             "owner": "ddev",
             "repo": "ddev",
-            "stars": 3973,
+            "stars": 3977,
             "topics": [
               "backdrop",
               "craftcms",
@@ -264,11 +264,11 @@
             "id": 44771822,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-10T13:55:56Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T14:06:55Z",
+            "open_issues": 1,
             "owner": "markshust",
             "repo": "docker-magento",
-            "stars": 2867,
+            "stars": 2866,
             "topics": [
               "docker",
               "docker-compose",
@@ -293,8 +293,8 @@
             "id": 25814103,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T21:32:38Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-02T15:07:49Z",
+            "open_issues": 11,
             "owner": "netz98",
             "repo": "n98-magerun2",
             "stars": 926,
@@ -348,7 +348,7 @@
             "id": 113209707,
             "language": "Java",
             "license": "OSL-3.0",
-            "last_commit": "2026-11-24T12:30:12Z",
+            "last_commit": "2026-12-02T06:17:40Z",
             "open_issues": 20,
             "owner": "magento",
             "repo": "magento2-phpstorm-plugin",
@@ -545,8 +545,8 @@
             "id": 384900364,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:30:04Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T15:23:43Z",
+            "open_issues": 1,
             "owner": "jellesiderius",
             "repo": "mage-db-sync",
             "stars": 86,
@@ -603,8 +603,8 @@
             "id": 406900518,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:29:53Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T15:55:05Z",
+            "open_issues": 2,
             "owner": "faradey",
             "repo": "madock",
             "stars": 42,
@@ -662,8 +662,8 @@
             "id": 845558727,
             "language": "PHP",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T09:47:31Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-01T20:10:26Z",
+            "open_issues": 8,
             "owner": "OpenForgeProject",
             "repo": "mageforge",
             "stars": 27,
@@ -713,6 +713,34 @@
             ]
           },
           "first_seen": "2026-08-28T05:18:31.202Z"
+        },
+        {
+          "node_type": "item",
+          "title": "magento2-devcontainer",
+          "description": "🫡 - Devcontainer for Magento 2 development.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A devcontainer for Magento 2",
+            "homepage": "https://devcontainer.mappia.io",
+            "id": 1103211513,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-11-27T20:22:41Z",
+            "open_issues": 4,
+            "owner": "graycoreio",
+            "repo": "magento2-devcontainer",
+            "stars": 18,
+            "topics": [
+              "devcontainer",
+              "docker",
+              "ecommerce",
+              "infrastructure",
+              "magento2",
+              "php"
+            ]
+          },
+          "first_seen": "2026-12-02T16:43:58.900Z"
         },
         {
           "node_type": "item",
@@ -867,6 +895,33 @@
             },
             {
               "node_type": "item",
+              "title": "magento2-regenerate_url_rewrites",
+              "description": "🫡 - Console command to regenerate the URL rewrites of products and categories.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Magento 2 extension which add feature of regenerating a url rewrites of products/categories",
+                "homepage": null,
+                "id": 104642467,
+                "language": "PHP",
+                "license": "OSL-3.0",
+                "last_commit": "2026-11-22T19:46:12Z",
+                "open_issues": 4,
+                "owner": "olegkoval",
+                "repo": "magento2-regenerate_url_rewrites",
+                "stars": 442,
+                "topics": [
+                  "extension",
+                  "magento",
+                  "magento2",
+                  "php",
+                  "regenerate-url-rewrites"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
               "title": "Developer Toolbar",
               "description": "Magento 2 Developer Toolbar.",
               "children": [],
@@ -909,6 +964,31 @@
             },
             {
               "node_type": "item",
+              "title": "magento2-regenerate-catalog-urls",
+              "description": "🫡 - Console commands to regenerate product and category URL rewrites and category URL paths.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "This extension adds console commands to be able to regenerate;  a product rewrite URL based on its url path; a category rewrite URL based on its url path; a category URL path based on its URL key and its parent categories.",
+                "homepage": "https://elgentos.com",
+                "id": 122474822,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-11-25T12:30:12Z",
+                "open_issues": 4,
+                "owner": "elgentos",
+                "repo": "magento2-regenerate-catalog-urls",
+                "stars": 284,
+                "topics": [
+                  "magento2-extension",
+                  "magento2-extension-free",
+                  "magento2-module"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
               "title": "Magewire PHP",
               "description": "🫡 - A Laravel Livewire port for building complex AJAX-based components with ease. Used by the Hyvä Checkout.",
               "children": [],
@@ -944,7 +1024,7 @@
                 "language": "PHP",
                 "license": null,
                 "last_commit": "2026-11-27T11:43:59Z",
-                "open_issues": 47,
+                "open_issues": 49,
                 "owner": "sansecio",
                 "repo": "magevulndb",
                 "stars": 226,
@@ -1131,8 +1211,8 @@
                 "id": 65015287,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-29T19:27:03Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T14:01:12Z",
+                "open_issues": 0,
                 "owner": "yireo",
                 "repo": "Yireo_Whoops",
                 "stars": 101,
@@ -1199,6 +1279,35 @@
             },
             {
               "node_type": "item",
+              "title": "Magento 2 MCP Module",
+              "description": "Extensible MCP server module that lets MCP-compatible AI agents work with a store.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Extensible MCP module for Magento2 - Interact with your store through any MCP-compatible AI agent",
+                "homepage": "https://magebit.com/magento-mcp",
+                "id": 1206749337,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-12-02T12:47:25Z",
+                "open_issues": 5,
+                "owner": "magebitcom",
+                "repo": "magento2-mcp-module",
+                "stars": 26,
+                "topics": [
+                  "adobe",
+                  "adobe-commerce",
+                  "ai",
+                  "magento2",
+                  "magento2-extension",
+                  "magento2-module",
+                  "mcp-server"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
               "title": "Dot Env",
               "description": "Magento 2 Environment Variable Component implementing Symfony Dotenv.",
               "children": [],
@@ -1256,7 +1365,7 @@
                 "id": 918140239,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-12-01T08:11:51Z",
+                "last_commit": "2026-12-01T23:53:41Z",
                 "open_issues": 0,
                 "owner": "LokiExtensions",
                 "repo": "Loki_Components",
@@ -1326,7 +1435,7 @@
                 "open_issues": 27,
                 "owner": "deployphp",
                 "repo": "deployer",
-                "stars": 11127,
+                "stars": 11128,
                 "topics": [
                   "deploy",
                   "deployment",
@@ -1476,6 +1585,43 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "module-eu-withdrawal",
+              "description": "🫡 - EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "EU withdrawal button for Magento 2 (Widerrufsbutton) — consumer right-of-withdrawal flow required by 19 June 2026 under Directive (EU) 2023/2673. Compliant returns workflow, audit trail, durable-medium receipt. Free edition, Hyvä-compatible.",
+                "homepage": "https://mageme.com/magento-2-withdrawal-button-extension.html",
+                "id": 1256405131,
+                "language": "PHP",
+                "license": "NOASSERTION",
+                "last_commit": "2026-10-28T22:33:12Z",
+                "open_issues": 0,
+                "owner": "mageme",
+                "repo": "module-eu-withdrawal",
+                "stars": 21,
+                "topics": [
+                  "consumer-rights",
+                  "cooling-off",
+                  "ecommerce",
+                  "eu-compliance",
+                  "hyva",
+                  "magento-2",
+                  "magento-extension",
+                  "magento-module",
+                  "magento2",
+                  "returns",
+                  "right-of-withdrawal",
+                  "widerruf",
+                  "widerrufsbutton",
+                  "withdrawal",
+                  "withdrawal-button"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             },
             {
               "node_type": "item",
@@ -1821,7 +1967,7 @@
                 "id": 54476408,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-12-01T07:20:57Z",
+                "last_commit": "2026-12-02T14:39:17Z",
                 "open_issues": 138,
                 "owner": "Smile-SA",
                 "repo": "elasticsuite",
@@ -1852,7 +1998,7 @@
                 "id": 54131069,
                 "language": "PHP",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T09:41:08Z",
+                "last_commit": "2026-12-02T11:09:21Z",
                 "open_issues": 5,
                 "owner": "algolia",
                 "repo": "algoliasearch-magento-2",
@@ -1965,7 +2111,7 @@
                 "id": 1190395089,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:48:23Z",
+                "last_commit": "2026-12-01T18:50:19Z",
                 "open_issues": 0,
                 "owner": "run-as-root",
                 "repo": "Typesense-Magento-2",
@@ -2071,7 +2217,7 @@
                 "id": 57097263,
                 "language": "PHP",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T07:54:22Z",
+                "last_commit": "2026-12-02T09:21:58Z",
                 "open_issues": 26,
                 "owner": "mageplaza",
                 "repo": "magento-2-blog",
@@ -2176,6 +2322,85 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Angeo LLMs.txt",
+              "description": "Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Make your Magento 2 catalog readable to AI. Generates spec-compliant llms.txt, llms-full.txt, llms.jsonl and on-the-fly Markdown page mirrors so ChatGPT, Claude, Gemini & Perplexity can ingest your store efficiently. Multi-store, Page Builder-aware, large-catalog safe. CLI, cron, admin. Free & MIT.",
+                "homepage": "https://angeo.dev/",
+                "id": 1222814925,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-12-02T06:30:25Z",
+                "open_issues": 0,
+                "owner": "angeo-dev",
+                "repo": "module-llms-txt",
+                "stars": 18,
+                "topics": [
+                  "aeo",
+                  "ai-engine-optimization",
+                  "ai-search",
+                  "ai-visibility",
+                  "ai-visibility-tracker",
+                  "chatgpt",
+                  "claude",
+                  "ecommerce",
+                  "gemini",
+                  "generative-engine-optimization",
+                  "jsonl",
+                  "llm",
+                  "llms",
+                  "llms-txt",
+                  "llmstxt",
+                  "magento",
+                  "magento2",
+                  "magento2-module",
+                  "perplexity",
+                  "php"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
+              "title": "magento2-catalog-infinite-scroll",
+              "description": "AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Seamless AJAX infinite scroll & load-more for Magento 2 — category, search, Page Builder, CMS and widget lists, with masonry/isotope/packery layouts. Self-hosted, zero CDN.",
+                "homepage": "https://www.coullworks.com/projects/magento/infinite-scroll",
+                "id": 116046557,
+                "language": "JavaScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-17T19:37:56Z",
+                "open_issues": 0,
+                "owner": "CoullWorks",
+                "repo": "magento2-catalog-infinite-scroll",
+                "stars": 9,
+                "topics": [
+                  "ajax-pagination",
+                  "coullworks",
+                  "ecommerce",
+                  "infinite-scroll",
+                  "isotope",
+                  "load-more",
+                  "magento",
+                  "magento2",
+                  "magento2-extension",
+                  "magento2-module",
+                  "magento2-project",
+                  "masonry",
+                  "packery",
+                  "pagebuilder",
+                  "php"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             }
           ],
           "description": null,
@@ -2184,6 +2409,42 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "Mageplaza SMTP",
+              "description": "Send transactional emails through a custom SMTP server, with an email log.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Magento 2 SMTP Extension helps the owner of store simply install SMTP (Simple Mail Transfer Protocol) server which transmits the messages into codes or numbers.",
+                "homepage": "https://www.mageplaza.com/magento-2-smtp/",
+                "id": 98162452,
+                "language": "PHP",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-01T04:09:15Z",
+                "open_issues": 43,
+                "owner": "mageplaza",
+                "repo": "magento-2-smtp",
+                "stars": 305,
+                "topics": [
+                  "email",
+                  "magento",
+                  "magento-2-extension",
+                  "magento2",
+                  "magento2-extension-free",
+                  "magento2-module",
+                  "mageplaza",
+                  "mageplaza-smtp",
+                  "mail-transfer-protocol",
+                  "mailer",
+                  "smtp",
+                  "smtp-configuration",
+                  "smtp-extension",
+                  "smtp-server"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
             {
               "node_type": "item",
               "title": "Google Tag Manager",
@@ -2309,8 +2570,8 @@
                 "id": 1116132883,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-12-01T09:22:50Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-02T13:30:15Z",
+                "open_issues": 4,
                 "owner": "mage-os-lab",
                 "repo": "module-blog",
                 "stars": 26,
@@ -2332,6 +2593,95 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Mage-OS RMA",
+              "description": "🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Return Merchandise Authorization (RMA) for Mage-OS / Magento",
+                "homepage": null,
+                "id": 1157078608,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-11-17T12:05:02Z",
+                "open_issues": 10,
+                "owner": "mage-os",
+                "repo": "module-rma",
+                "stars": 23,
+                "topics": [
+                  "adobecommerce",
+                  "ecommerce",
+                  "extension",
+                  "mage-os",
+                  "mage-os-lab",
+                  "magento",
+                  "magento2",
+                  "returns",
+                  "rma"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Mage-OS Shopping Feed",
+              "description": "Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Product feed generation for Mage-OS and Magento Open Source. Includes Google Shopping, Local Inventory, Promotions, Meta, Microsoft, TikTok, and Pinterest presets, custom mappings, filters, scheduling, FTP/SFTP delivery, and an optional migration companion for Rocket Shopping Feeds.",
+                "homepage": null,
+                "id": 1330962145,
+                "language": "PHP",
+                "license": "OSL-3.0",
+                "last_commit": "2026-12-01T21:31:55Z",
+                "open_issues": 1,
+                "owner": "mage-os",
+                "repo": "module-shopping-feed",
+                "stars": 18,
+                "topics": [
+                  "adobecommerce",
+                  "ecommerce",
+                  "extension",
+                  "google-shopping",
+                  "mage-os",
+                  "mage-os-lab",
+                  "magento",
+                  "magento2",
+                  "shopping-feed"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ACP-for-Magento-2",
+              "description": "Agentic Commerce Protocol integration, with a product feed for AI shopping agents.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Agentic Commerce Protocol (ACP) for Magento 2 and Mage-OS: product feed and Agentic Checkout API for AI agents",
+                "homepage": null,
+                "id": 1073653489,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-12-01T18:36:22Z",
+                "open_issues": 0,
+                "owner": "run-as-root",
+                "repo": "ACP-for-Magento-2",
+                "stars": 13,
+                "topics": [
+                  "acp",
+                  "agentic-commerce",
+                  "ai-agents",
+                  "mage-os",
+                  "magento2"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             },
             {
               "children": [
@@ -2478,7 +2828,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-03T13:35:48Z",
-                "open_issues": 13,
+                "open_issues": 15,
                 "owner": "justbetter",
                 "repo": "magento2-sentry",
                 "stars": 189,
@@ -2633,8 +2983,8 @@
                 "id": 66253147,
                 "language": "PHP",
                 "license": "OSL-3.0",
-                "last_commit": "2026-11-28T21:37:14Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-02T13:06:30Z",
+                "open_issues": 1,
                 "owner": "yireo",
                 "repo": "Yireo_CheckoutTester2",
                 "stars": 93,
@@ -2750,8 +3100,8 @@
                 "id": 958826243,
                 "language": "Less",
                 "license": "MIT",
-                "last_commit": "2026-10-27T03:47:12Z",
-                "open_issues": 13,
+                "last_commit": "2026-12-01T16:31:52Z",
+                "open_issues": 10,
                 "owner": "mage-os",
                 "repo": "theme-adminhtml-m137",
                 "stars": 39,
@@ -2798,6 +3148,33 @@
             },
             {
               "node_type": "item",
+              "title": "Mago",
+              "description": "AI admin assistant that answers questions about the store and changes settings after confirmation.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Mago: open source AI admin assistant for Magento 2 and Mage-OS",
+                "homepage": null,
+                "id": 1302825345,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-12-01T12:07:01Z",
+                "open_issues": 57,
+                "owner": "mago-assistant",
+                "repo": "mago",
+                "stars": 26,
+                "topics": [
+                  "admin-assistant",
+                  "ai",
+                  "mage-os",
+                  "magento2",
+                  "mago"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
               "title": "Product Links Navigator",
               "description": "Enhances admin product-to-product navigation. Adds direct frontend/backend links to products in grids and modals, and a \"Parent Products\" tab.",
               "children": [],
@@ -2824,6 +3201,63 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "magento2-composer-dashboard",
+              "description": "Admin dashboard showing installed Composer packages and available updates.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1121343846,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-11-23T12:41:32Z",
+                "open_issues": 0,
+                "owner": "LBannenberg",
+                "repo": "magento2-composer-dashboard",
+                "stars": 16,
+                "topics": [
+                  "composer",
+                  "composer2",
+                  "magento",
+                  "magento2",
+                  "magento2-module"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EU Tax Rate Sync",
+              "description": "Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Free open-source Magento 2 extension — automatic EU VAT rate synchronization. Imports all 27 EU countries + CH/GB/NO with standard & reduced rates. Auto-creates Tax Rules. MIT-licensed.",
+                "homepage": "https://www.storetown-media.de/eu-tax-rate-sync-fuer-magento-2-community/",
+                "id": 1238924713,
+                "language": "PHP",
+                "license": "MIT",
+                "last_commit": "2026-11-25T14:48:32Z",
+                "open_issues": 0,
+                "owner": "storetown-media",
+                "repo": "stm-magento-2-eu-tax-rate-sync",
+                "stars": 0,
+                "topics": [
+                  "automatic-tax-sync",
+                  "free-extension",
+                  "magento",
+                  "magento2",
+                  "tax-rates",
+                  "tax-rules",
+                  "tax-sync",
+                  "vat-rates"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             },
             {
               "children": [
@@ -2939,6 +3373,44 @@
           "children": [
             {
               "node_type": "item",
+              "title": "m2-meta-security-patches",
+              "description": "Composer meta-package that applies the critical and isolated security patches Adobe releases.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Composer meta-package that automatically applies critical and isolated security patches for Magento 2 / Adobe Commerce, released by Adobe",
+                "homepage": "https://www.samdjames.uk/blog/magento-isolated-patching-meta-package/",
+                "id": 1147495230,
+                "language": "Python",
+                "license": "OSL-3.0",
+                "last_commit": "2026-11-02T23:27:58Z",
+                "open_issues": 0,
+                "owner": "SamJUK",
+                "repo": "m2-meta-security-patches",
+                "stars": 26,
+                "topics": [
+                  "adobe-commerce",
+                  "composer-package",
+                  "magento",
+                  "magento-security-patches",
+                  "magento2",
+                  "magento2-module",
+                  "php",
+                  "security-patch",
+                  "vulnerability-management"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "Security"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
               "title": "PAYONE",
               "description": "🫡 - PAYONE Payment Integration.",
               "children": [],
@@ -3009,6 +3481,35 @@
           "children": [
             {
               "node_type": "item",
+              "title": "Magento-nginx-config",
+              "description": "🔥 - Optimised Nginx configuration for Magento 2.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Default Nginx config for Magento 2",
+                "homepage": "https://www.magenx.com",
+                "id": 6202332,
+                "language": null,
+                "license": "GPL-3.0",
+                "last_commit": "2026-07-31T13:30:37Z",
+                "open_issues": 0,
+                "owner": "magenx",
+                "repo": "Magento-nginx-config",
+                "stars": 504,
+                "topics": [
+                  "config",
+                  "magento",
+                  "magento-installation",
+                  "magento2",
+                  "magento2-installation",
+                  "nginx",
+                  "webserver"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
               "title": "Ethan3600/magento2-CronjobManager",
               "description": "🔥 - Cron Job Manager for Magento 2.",
               "children": [],
@@ -3034,6 +3535,59 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Magento Inventory (MSI)",
+              "description": "🫡 - Source of the Multi-Source Inventory modules.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Magento Inventory Project (a.k.a MSI)",
+                "homepage": null,
+                "id": 91593797,
+                "language": "PHP",
+                "license": "OSL-3.0",
+                "last_commit": "2026-11-26T15:52:02Z",
+                "open_issues": 175,
+                "owner": "magento",
+                "repo": "inventory",
+                "stars": 356,
+                "topics": [
+                  "cataloginventory",
+                  "cqrs",
+                  "inventory",
+                  "magento",
+                  "magento2",
+                  "magentomsi",
+                  "msi",
+                  "php"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Yireo_Webp2",
+              "description": "🫡 - Adds WebP image support to Magento 2.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Magento 2 module to add WebP support to Magento 2",
+                "homepage": null,
+                "id": 176673041,
+                "language": "PHP",
+                "license": "OSL-3.0",
+                "last_commit": "2026-12-02T16:21:13Z",
+                "open_issues": 5,
+                "owner": "yireo",
+                "repo": "Yireo_Webp2",
+                "stars": 212,
+                "topics": [
+                  "magento2-module"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             },
             {
               "node_type": "item",
@@ -3201,6 +3755,44 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Govard",
+              "description": "Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Go-based local development orchestrator for Magento, Laravel, Symfony, Next.js, WordPress, and more. Docker stacks, SSL, Xdebug, and a desktop dashboard.",
+                "homepage": "https://govard.ddtcorex.com",
+                "id": 1152886960,
+                "language": "Go",
+                "license": "MIT",
+                "last_commit": "2026-11-27T13:26:48Z",
+                "open_issues": 2,
+                "owner": "ddtcorex",
+                "repo": "govard",
+                "stars": 15,
+                "topics": [
+                  "dev-tools",
+                  "django",
+                  "docker",
+                  "docker-compose",
+                  "go",
+                  "golang",
+                  "laravel",
+                  "local-development",
+                  "magento",
+                  "magento2",
+                  "mageos",
+                  "nextjs",
+                  "shopware",
+                  "symfony",
+                  "wordpress",
+                  "xdebug"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             }
           ],
           "description": null,
@@ -3221,7 +3813,7 @@
                 "id": 274976294,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T15:18:39Z",
+                "last_commit": "2026-12-01T13:29:59Z",
                 "open_issues": 32,
                 "owner": "graphcommerce-org",
                 "repo": "graphcommerce",
@@ -3237,6 +3829,30 @@
                 ]
               },
               "first_seen": "2026-08-28T05:18:31.202Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Satoshi for Hyvä",
+              "description": "Open-source storefront theme built on top of Hyvä.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Satoshi for Hyvä is the first original & open-source theme built on top of Hyva frontend.",
+                "homepage": "https://www.satoshitheme.com/hyva",
+                "id": 778264973,
+                "language": "HTML",
+                "license": "OSL-3.0",
+                "last_commit": "2026-09-15T11:55:30Z",
+                "open_issues": 15,
+                "owner": "scandiweb",
+                "repo": "satoshi-hyva",
+                "stars": 289,
+                "topics": [
+                  "hyva",
+                  "magento2"
+                ]
+              },
+              "first_seen": "2026-12-02T16:43:58.900Z"
             },
             {
               "node_type": "item",
@@ -3470,11 +4086,11 @@
             "id": 2884111,
             "language": "PHP",
             "license": "OSL-3.0",
-            "last_commit": "2026-11-30T15:16:09Z",
-            "open_issues": 2679,
+            "last_commit": "2026-12-02T16:04:26Z",
+            "open_issues": 2688,
             "owner": "magento",
             "repo": "magento2",
-            "stars": 12251,
+            "stars": 12253,
             "topics": [
               "ecommerce",
               "ecommerce-platform",
@@ -3573,10 +4189,10 @@
             "language": null,
             "license": "WTFPL",
             "last_commit": "2026-10-30T20:46:41Z",
-            "open_issues": 95,
+            "open_issues": 96,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32821,
+            "stars": 32820,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -3615,6 +4231,41 @@
           "first_seen": "2026-08-28T05:18:31.202Z"
         },
         {
+          "node_type": "item",
+          "title": "Awesome Magento AI",
+          "description": "A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Curated list of AI tools for Magento 2, Adobe Commerce & Mage-OS — agent skills, MCP servers, modules, CLIs, starter kits",
+            "homepage": "https://github.com/MagePsycho/awesome-magento-ai",
+            "id": 1331176828,
+            "language": null,
+            "license": "CC0-1.0",
+            "last_commit": "2026-11-10T11:13:01Z",
+            "open_issues": 2,
+            "owner": "MagePsycho",
+            "repo": "awesome-magento-ai",
+            "stars": 18,
+            "topics": [
+              "adobe-commerce",
+              "agent-skills",
+              "ai",
+              "awesome",
+              "awesome-list",
+              "claude-code",
+              "ecommerce",
+              "llm",
+              "mage-os",
+              "magento",
+              "magento2",
+              "mcp",
+              "mcp-server"
+            ]
+          },
+          "first_seen": "2026-12-02T16:43:58.900Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
@@ -3647,7 +4298,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:52:14.812Z",
+    "last_updated": "2026-12-02T16:43:58.900Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Magento 2 Extensions, Resources and other Highlights",
@@ -3655,8 +4306,8 @@
       "id": 80614782,
       "language": "PHP",
       "license": "MIT",
-      "last_commit": "2026-12-01T04:08:46Z",
-      "open_issues": 7,
+      "last_commit": "2026-12-01T18:19:35Z",
+      "open_issues": 1,
       "owner": "run-as-root",
       "repo": "awesome-magento2",
       "stars": 1180,
@@ -3673,7 +4324,7 @@
         "php"
       ]
     },
-    "original_repository_sha": "d189af9b60f53918b207754b851571c817979267",
+    "original_repository_sha": "9acf67d9343ec77ef16323f242c2f06148980280",
     "enhanced_repository": "enhansome/enhansome-magento2",
     "enhanced_repository_description": null,
     "title": "Awesome Magento 2 with stars"
